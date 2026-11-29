@@ -52,7 +52,7 @@ export function BlogSection() {
                   <PrimaryButton
                     dark
                     as="a"
-                    href="https://drive.google.com/file/d/1QP1e9jb2dl8Rbvx9QJt7ccOHyZqH9UPf/view"
+                    href="https://drive.google.com/file/d/1zJenaj7KbM3e9mTMSpLYJTg9-YYqDp2I/view"
                     target="_blank"
                   >
                     View Latest

@@ -215,20 +215,20 @@ export const leaders: LeaderInfo[] = [
     youtube: ''
   },
   {
-    name: 'Clara Zhen',
+    name: 'Mason Matich',
     position: 'Workspace Manager',
-    img: '/images/claraz.jpg',
-    email: 'czhen@stanford.edu',
+    img: '/images/masonm.jpg',
+    email: 'mcmatich@stanford.edu',
     linkedIn: '',
     instagram: '',
     twitter: '',
     youtube: ''
   },
   {
-    name: 'Rachel Chen',
+    name: 'Kai Song',
     position: 'Workspace Manager',
-    img: '/images/rachelc.jpg',
-    email: 'rchen86@stanford.edu',
+    img: '/images/kais.jpg',
+    email: 'kaisong@stanford.edu',
     linkedIn: '',
     instagram: '',
     twitter: '',

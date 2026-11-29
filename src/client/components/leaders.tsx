@@ -228,7 +228,7 @@ export const leaders: LeaderInfo[] = [
     name: 'Kai Song',
     position: 'Workspace Manager',
     img: '/images/kais.jpg',
-    email: 'kaisong@stanford.ed
+    email: 'kaisong@stanford.edu',
     linkedIn: '',
     instagram: '',
     twitter: '',
